@@ -21,6 +21,6 @@ Close the game and delete `mediapc/TimeOfDay/TimeOfDay_Brio.ppr` from the game f
 Requires Python. Run the appropriate command from the project folder and replace the example path with your game folder.
 
 ```powershell
-python .\FH6-Night.py on --game "C:\Forza Horizon 6"
+python .\FH6-Night.py on --game "C:\Games\Forza Horizon 6"
 python .\FH6-Night.py off --game "C:\Games\Forza Horizon 6"
 ```
